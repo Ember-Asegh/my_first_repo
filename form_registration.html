@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Student registration form">
+    <meta name="keywords" content="student; registration; form">
+    <title>Student Registration Form</title>
+</head>
+<body>
+    <h1>Student Registration Form</h1>
+    <form>
+        <label for="fname">First Name: </label><br>
+        <input type="text" id="fname" name="fname" placeholder="John" required><br><br>
+        <label for="lname">Last Name: </label><br>
+        <input type="text" id="lname" name="lname" placeholder="Doe" required><br><br>
+
+        <label for="username">Enter your username: </label><br>
+        <input type="text" id="username" name="username" required minlength="5"><br><br>
+
+        <label for="email">Enter your Email Address: </label><br>
+        <input type="email" id="email" name="email" placeholder="example@email.com" required><br><br>
+
+        <label for="password">Enter your password: </label><br>
+        <input type="password" id="password" name="password" required><br>
+
+        <p>Choose your gender: </p>
+        <input type="radio" id="female" name="gender" value="female" checked>
+        <label for="female">Female</label>
+
+        <input type="radio" id="male" name="gender" value="male" >
+        <label for="male">Male</label><br><br>
+
+        <label for="country">Select your country:</label>
+        <select id="country" name="country" required>
+            <option value="" disabled selected>Choose a Country....</option>
+            <option value="Nigeria">Nigeria</option>
+            <option value="Rwanda">Rwanda</option>
+            <option value="Senegal">Senegal</option>
+            <option value="Tanzania">Tanzania</option>
+            <option value="Ghana">Ghana</option>
+            <option value="Cote d'Ivoire">Cote d'Ivoire</option>
+            <option value="Burkina Faso">Burkina Faso</option>
+            <option value="Kenya">Kenya</option>
+            <option value="Uganda">Uganda</option>
+            <option value="Zimbabwe">Zimbabwe</option>
+        </select><br><br>
+
+        <label for="dob">Enter your Date of Birth: </label>
+        <input type="date" id="dob" name="dob" required><br><br>
+
+        <label for="fav_color">Choose your favourite color: </label>
+        <input type="color" id="fav_color" name="fav_color" required><br><br>
+
+        <button type="Submit">Register Student</button><br><br>
+
+        <input type="reset" value="Clear Data"><br><br>
+
+        <label>Volume: <input type="range" id="vol" name="vol" min="0" max="100"></label><br><br>
+
+        <label>Attachments: <input type="file" id="file" name="file" required multiple></label><br><br>
+
+        <label>Enter the time of the party: <input type="time"></label><br><br>
+
+        <label>Course of Study: <input placeholder="Enter Course: " list="Courses"></label>
+
+        <datalist id="Courses">
+            <option value="Web Development"></option>
+            <option value="Python Programming"></option>
+            <option value="Data Analysis"></option>
+            <option value="Cyber Security"></option>
+            <option value="Software Development"></option>
+            <option value="Digital Literacy"></option>
+        </datalist>
+    </form>
+    datalist>option*8^section
+</body>
+</html>
+
+
+
